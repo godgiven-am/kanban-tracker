@@ -21,9 +21,9 @@ export default function Board() {
 
   return (
     <DndContext sensors={sensors} onDragEnd={onDragEnd}>
-      <div className="board">
-        {columns.map((col) => (
-          <Column key={col.id} column={col} />
+      <div className="mx-auto grid max-w-[1400px] grid-cols-[repeat(auto-fit,minmax(280px,1fr))] items-start gap-4 p-4">
+        {columns.map((col, i) => (
+          <Column key={col.id} column={col} accent={i} />
         ))}
       </div>
     </DndContext>

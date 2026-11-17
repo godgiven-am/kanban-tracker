@@ -16,5 +16,13 @@
     --muted-foreground: 215 16% 40%;
     --border: 214 32% 85%;
   }
-  .ui, .ui *, .ui ::before, .ui ::after { box-sizing: border-box; border: 0 solid hsl(var(--border)); }
+  /* Preflight is disabled, so the minimal reset lives here and applies to the whole app */
+  *, ::before, ::after { box-sizing: border-box; border: 0 solid hsl(var(--border)); }
+  body { margin: 0; font-family: Inter, system-ui, -apple-system, 'Segoe UI', sans-serif; background: #f5f6f8; color: hsl(var(--foreground)); -webkit-font-smoothing: antialiased; }
+  button, input, textarea { font: inherit; color: inherit; }
+  button { cursor: pointer; background: none; padding: 0; }
+  h2, h3, h4, p { margin: 0; }
 }
+
+.handle { cursor: grab; touch-action: none; }
+.handle:active { cursor: grabbing; }

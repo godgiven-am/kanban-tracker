@@ -41,7 +41,7 @@ export default function App() {
   const tabs: View[] = isAdmin(user) ? ['board', 'profile', 'help', 'moderation'] : ['board', 'profile', 'help'];
   return (
     <>
-      <header className="ui flex items-center gap-2 border-b bg-background px-3 py-2">
+      <header className="sticky top-0 z-20 flex items-center gap-2 border-b bg-background/90 px-4 py-2 backdrop-blur">
         {tabs.map((t) => (
           <Button key={t} size="sm" variant={view === t ? 'default' : 'ghost'} onClick={() => setView(t)}>{MSG.nav[t]}</Button>
         ))}

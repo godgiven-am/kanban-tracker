@@ -27,6 +27,21 @@ export const ACCOUNT_STATUS_LABELS = {
 export const MSG = {
   nav: { board: 'Доска', profile: 'Профиль', help: 'Справка', moderation: 'Модерация' },
   common: { send: 'Отправить', save: 'Сохранить', cancel: 'Отмена', edit: 'Редактировать', delete: 'Удалить', report: 'Пожаловаться', loading: 'Загрузка…' },
+  board: {
+    addCard: 'Добавить карточку',
+    newCard: 'Новая карточка',
+    editCard: 'Редактировать карточку',
+    cardTitle: 'Название',
+    cardDescription: 'Описание',
+    titlePlaceholder: 'Что нужно сделать?',
+    descriptionPlaceholder: 'Добавьте подробности (необязательно)',
+    titleError: 'Название — минимум 3 символа',
+    emptyColumn: 'Перетащите карточку сюда',
+    drag: 'Перетащить',
+    comments: 'Комментарии',
+    hideComments: 'Скрыть',
+    confirmDelete: 'Удалить карточку вместе с комментариями?',
+  },
   comments: {
     title: 'Комментарии',
     placeholder: 'Напишите комментарий…',
