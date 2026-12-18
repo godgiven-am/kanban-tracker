@@ -1,15 +1,24 @@
 {
-    "permissions": {
-        "allow": [
-            "Bash(npm test)",
-            "Bash(git *)"
-        ],
-        "deny": [
-            "Bash(git push *)",
-            "Read(**/.env*)"
-        ],
-        "ask": [
-            "Bash(git commit *)"
+  "permissions": {
+    "allow": ["Bash(npm test)", "Bash(git *)"],
+    "deny": ["Bash(git push *)", "Read(**/.env*)"],
+    "ask": ["Bash(git commit *)"]
+  },
+  "enabledPlugins": {
+    "frontend-design@claude-plugins-official": true
+  },
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "Edit|Write",
+        "hooks": [
+          {
+            "type": "command",
+            "if": "Edit(*.ts)|Write(*.ts)",
+            "command": "jq -r '.tool_input.file_path ' | xargs npx prettier --write --ignore-unknown "
+          }
         ]
-    }
+      }
+    ]
+  }
 }

@@ -3,5 +3,8 @@
     "allow": [
       "Bash(npm i *)"
     ]
-  }
+  },
+  "disabledMcpjsonServers": [
+    "playwright"
+  ]
 }
